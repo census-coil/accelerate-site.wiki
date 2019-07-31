@@ -1,0 +1,1 @@
+[Inspiration](https://github.com/CivicActions/ckanext-ed/wiki/Data-steward-archetypes)
