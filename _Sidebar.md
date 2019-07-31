@@ -4,7 +4,6 @@
 * [User scenarios](Product-framing#key-scenarios)
 
 #### User research
-
 * [Archetypes](Archetypes)
 
 #### Measurement and evaluation
