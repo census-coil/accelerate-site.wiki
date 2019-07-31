@@ -2,6 +2,7 @@
 * [Problem statement](Product-framing#problem-statement)
 * [Vision](Product-framing#our-vision)
 * [User scenarios](Product-framing#key-scenarios)
+* [Prioritization scale](Prioritization-scale)
 
 #### User research
 * [Archetypes](Archetypes)
